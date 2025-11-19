@@ -4,7 +4,7 @@ variable "sample_string" {
 ## Shell scripting equivalent sample_string="Hello World"
 
 variable "sample_number" {
-  default = 100
+  default = 1000
 }
 
 # 10.6 is also a number in terraform
@@ -26,7 +26,7 @@ variable "sample_list" {
     100,
     "hello",
     true,
-    123
+    1234
   ]
 }
 
